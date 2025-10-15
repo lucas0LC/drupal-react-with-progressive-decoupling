@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* Configura o Tailwind para usar o arquivo de config e encontrar as classes */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

@@ -1,0 +1,25 @@
+uuid: 0f6feea4-7782-41bc-bca0-1a828dee4f15
+langcode: en
+status: true
+dependencies:
+  module:
+    - custom_block
+    - system
+  theme:
+    - custom_theme
+id: custom_theme_customsidebarrelatednews
+theme: custom_theme
+region: sidebar
+weight: 0
+provider: null
+plugin: custom_sidebar_block
+settings:
+  id: custom_sidebar_block
+  label: 'Custom Sidebar: Related News'
+  label_display: '0'
+  provider: custom_block
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '/node/*'

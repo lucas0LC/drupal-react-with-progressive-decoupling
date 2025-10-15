@@ -1,0 +1,5 @@
+name: Finance API
+type: module
+description: "Provides a JSON API to fetch finance data."
+core_version_requirement: ^11
+package: Custom

@@ -1,0 +1,23 @@
+{#
+  Template customizado para o bloco de Site Branding.
+
+  Usa Flexbox do Tailwind para alinhar o logo e o nome do site horizontalmente,
+  com espaçamento e estilos de texto para um visual moderno.
+#}
+{% extends "block.html.twig" %}
+
+{% set title_hidden = true %}
+
+{% block content %}
+	<a href="{{ path('<front>') }}" rel="home" class="flex items-center gap-3 text-gray-800 hover:text-blue-600 transition-colors duration-200">
+		{% if site_logo %}
+			<img src="{{ site_logo }}" alt="{{ 'Home'|t }}" class="h-10 w-10"/>
+		{% endif %}
+		{% if site_name %}
+			<span class="text-xl font-semibold">{{ site_name }}</span>
+		{% endif %}
+	</a>
+	{% if site_slogan %}
+		<p class="text-sm text-gray-500 mt-1">{{ site_slogan }}</p>
+	{% endif %}
+{% endblock %}

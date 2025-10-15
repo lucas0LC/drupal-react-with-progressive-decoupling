@@ -1,0 +1,9 @@
+{#
+ * Template para a região da barra lateral (sidebar).
+ *
+#}
+{% if content %}
+	<div{{attributes.addClass('lg:col-span-1','space-y-6','bg-white','rounded-lg','shadow','ml-2','p-6')}}>
+		{{ content }}
+	</div>
+{% endif %}

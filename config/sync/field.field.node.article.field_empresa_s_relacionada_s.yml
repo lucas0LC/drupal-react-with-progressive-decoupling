@@ -1,0 +1,29 @@
+uuid: fa2fe1d3-072c-480c-ba62-db8a2f044f42
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_empresa_s_relacionada_s
+    - node.type.article
+    - taxonomy.vocabulary.empresas
+id: node.article.field_empresa_s_relacionada_s
+field_name: field_empresa_s_relacionada_s
+entity_type: node
+bundle: article
+label: 'Empresa(s) relacionada(s)'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      empresas: empresas
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

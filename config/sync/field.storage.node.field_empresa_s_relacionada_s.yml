@@ -1,0 +1,20 @@
+uuid: c09b6013-89b8-49b7-8a95-151344bf0f05
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_empresa_s_relacionada_s
+field_name: field_empresa_s_relacionada_s
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

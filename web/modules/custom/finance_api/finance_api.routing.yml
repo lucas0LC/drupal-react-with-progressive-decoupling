@@ -1,0 +1,9 @@
+finance_api.data:
+  path: "/api/dados-financeiros/{ticker}"
+  defaults:
+    _controller: '\Drupal\finance_api\Controller\FinanceDataController::getFinanceData'
+    _title: "Finance Data"
+    _format: json
+  methods: [GET]
+  requirements:
+    _permission: "access content"

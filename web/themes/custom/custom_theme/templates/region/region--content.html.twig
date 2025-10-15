@@ -1,0 +1,13 @@
+{#
+  Template para a região de conteúdo principal (content).
+
+  Este arquivo sobrescreve o template de região padrão do Drupal para a região 'content'.
+  A classe 'space-y-6' é aplicada para adicionar um espaçamento vertical consistente
+  entre os blocos renderizados dentro desta região.
+  O layout geral da coluna (largura, fundo, etc.) é controlado por page.html.twig.
+#}
+{% if content %}
+  <div{{ attributes.addClass('space-y-6') }}>
+    {{ content }}
+  </div>
+{% endif %}

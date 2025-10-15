@@ -1,0 +1,25 @@
+uuid: fad0a785-05cb-41dd-b149-ff65c435855a
+langcode: en
+status: true
+dependencies:
+  module:
+    - custom_block
+    - system
+  theme:
+    - custom_theme
+id: custom_theme_reactcomponentblock
+theme: custom_theme
+region: content
+weight: -7
+provider: null
+plugin: spa_block
+settings:
+  id: spa_block
+  label: 'React Component Block'
+  label_display: '0'
+  provider: custom_block
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '/node/*'

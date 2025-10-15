@@ -1,0 +1,43 @@
+{#
+  Layout moderno com Tailwind CSS.
+  - Fundo da página cinza claro (bg-gray-100).
+  - Container principal centralizado com sombra.
+  - Cabeçalho e rodapé com cores de fundo e espaçamento.
+  - Grade responsiva para conteúdo e barra lateral.
+#}
+
+<div class="min-h-screen bg-gray-100 font-sans text-gray-800">
+
+	<header role="banner" class="bg-white shadow-sm">
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+			<div class="flex justify-between items-center py-4">
+				{{ page.header }}
+			</div>
+		</div>
+	</header>
+
+	<main role="main" class="py-8 sm:py-12">
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+			<div class="flex lg:flex-row flex-col">
+
+				<div class="lg:col-span-3 bg-white rounded-lg shadow p-6">
+					{{ page.content }}
+				</div>
+
+				{% if page.sidebar %}
+					{{ page.sidebar }}
+				{% endif %}
+
+			</div>
+		</div>
+	</main>
+
+	<footer role="contentinfo" class="bg-gray-800 text-white">
+		<div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+			<div class="text-center">
+				{{ page.footer_top }}
+			</div>
+		</div>
+	</footer>
+
+</div>
